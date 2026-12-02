@@ -1,0 +1,6 @@
+{
+  "name": "TRAVELEX",
+  "description": "Dunyoni kashf etish vaqti keldi — xalqaro sayohatlar, davlatlar, aviabiletlar va mehmonxonalarni bron qilish platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
